@@ -15,4 +15,5 @@ Meet hoeveel de content op de pagina onverwacht verspringt tijdens het laden.
 ## Speed Index: 
 Toont hoe snel de visuele content van de pagina zichtbaar wordt.
 
+## Waterfall Chart
 ![image](https://github.com/user-attachments/assets/1a146b33-e9ff-41ec-ad88-7bed789a7c71)
